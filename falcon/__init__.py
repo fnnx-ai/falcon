@@ -1,4 +1,4 @@
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "Oleh Kostromin, Iryna Kondrashchenko"
 
 from falcon.config import RunConfig as RunConfig
