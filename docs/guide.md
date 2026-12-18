@@ -289,11 +289,15 @@ Three files land in the output directory. `charges.h` holds the model as straigh
 #define CHARGES_FALCON_IMPLEMENTATION
 #include "charges_falcon.h"
 
+static charges_workspace_t workspace;
+
 cat_color[0] = charges_encode_cat_color("red");
-charges_run(rows, num_a, num_b, cat_color, cat_size, y_pred);
+charges_run(rows, num_a, num_b, cat_color, cat_size, y_pred, &workspace);
 ```
 
 `batch_size` is the largest number of rows one call may pass, and it fixes the size of the buffers the artifact reserves. A call can always pass fewer rows.
+
+The workspace holds the intermediate buffers of one call and needs no initialization. Reuse it for sequential calls; concurrent calls need a workspace each. FNNX 0.2 added this argument: with an older FNNX, `charges_run()` takes no workspace.
 
 Generating C requires FNNX's ahead-of-time compiler, the `fnnx.extras.compilers.c` module that `pip install "fnnx[compiler]"` brings in. Without it the call raises `CodegenError` saying as much.
 
