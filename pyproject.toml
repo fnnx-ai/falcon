@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 name = "falcon-ml"
-version = "1.0.0"
+version = "1.0.1"
 authors = [
   { name="Oleh Kostromin", email="oleh@dataforce.solutions" },
   { name="Iryna Kondrashchenko", email="iryna@dataforce.solutions" },
@@ -36,7 +36,7 @@ classifiers = [
 
 [project.optional-dependencies]
 runtime = [
-    "fnnx[core]>=0.0.3,<0.1.0",
+    "fnnx[core]>=0.0.3,<0.3.0",
     "onnxruntime<1.24.0 ; python_full_version < '3.11'",
     "onnxruntime>=1.18.1",
 ]

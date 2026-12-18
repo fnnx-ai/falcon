@@ -345,7 +345,7 @@ wheels = [
 
 [[package]]
 name = "falcon-ml"
-version = "1.0.0"
+version = "1.0.1"
 source = { editable = "." }
 dependencies = [
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -392,7 +392,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "catboost", marker = "extra == 'gbdt'", specifier = ">=1.2.10" },
-    { name = "fnnx", extras = ["core"], marker = "extra == 'runtime'", specifier = ">=0.0.3,<0.1.0" },
+    { name = "fnnx", extras = ["core"], marker = "extra == 'runtime'", specifier = ">=0.0.3,<0.3.0" },
     { name = "lightgbm", marker = "extra == 'gbdt'", specifier = ">=4.7.0" },
     { name = "numpy", specifier = ">=1.23.0,<3.0.0" },
     { name = "onnx", specifier = ">=1.16.0,<2.0.0" },
@@ -429,11 +429,11 @@ wheels = [
 
 [[package]]
 name = "fnnx"
-version = "0.0.12"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/99/e7/a5845c7c471949e494beb6f8aa6837f7f3e4cf31ab51dfa571b23fa004a0/fnnx-0.0.12.tar.gz", hash = "sha256:ef6369a209e579686d402617a91b3760d90025541a86f901d9f6ae422bdffcbc", size = 67594, upload-time = "2026-06-28T18:20:32.849Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/36/ef/f13ba8e0ddd85a7a3b66805e45eb6c8e458cd61da9dcf5c48c93415e614a/fnnx-0.2.0.tar.gz", hash = "sha256:f07f7aab52551eefc66bb6953a0987fd8b282f5a199d12a0913589befcdef4d0", size = 860340, upload-time = "2026-12-17T19:05:13.712Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ce/f1/42c8ac5bf17f0300079ec1b6a4a96610929b0a8e92c0c52445e543b7e7dc/fnnx-0.0.12-py3-none-any.whl", hash = "sha256:6e1c46ced2416c1dafb520ed90d1ad83ec293a0e0ce3393715ba57e97db31d0b", size = 51052, upload-time = "2026-06-28T18:20:31.599Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/39/0c4dc671a159c016f401f25fc3c451e3a58c158b4c35c522a79c8eccbe4c/fnnx-0.2.0-py3-none-any.whl", hash = "sha256:e9f640f65ab113e1963eba00db16ef3857ccf9ca806431f1fc8dc5418ec435be", size = 496735, upload-time = "2026-12-17T19:05:12.374Z" },
 ]
 
 [package.optional-dependencies]

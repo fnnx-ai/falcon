@@ -465,7 +465,13 @@ int main(void)
         cat_color[i] = demo_encode_cat_color(rows[i].color);
         cat_size[i] = demo_encode_cat_size(rows[i].size);
     }}
-    if (demo_run(batch, num_a, num_b, cat_color, {arguments}) != DEMO_OK) {{
+#ifdef DEMO_WORKSPACE_BYTES
+    static demo_workspace_t workspace;
+    int status = demo_run(batch, num_a, num_b, cat_color, {arguments}, &workspace);
+#else
+    int status = demo_run(batch, num_a, num_b, cat_color, {arguments});
+#endif
+    if (status != DEMO_OK) {{
         return 1;
     }}
     for (int32_t i = 0; i < batch; i++) {{

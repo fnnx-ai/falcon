@@ -162,8 +162,8 @@ def test_release_metadata_and_slimmed_core_dependencies() -> None:
         for requirement in configuration["project"]["dependencies"]
     }
 
-    assert configuration["project"]["version"] == "1.0.0"
-    assert falcon.__version__ == "1.0.0"
+    assert configuration["project"]["version"] == "1.0.1"
+    assert falcon.__version__ == "1.0.1"
     assert dependency_names == {
         "numpy",
         "onnx",
